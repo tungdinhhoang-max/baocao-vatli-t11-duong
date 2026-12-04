@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Báo cáo Vật lí 11E — Tháng 11/2026</title>
+<style>
+:root{
+  --navy:#152a4e; --navy2:#22406e; --navy3:#3a628f;
+  --xanh:#0f7b52; --xanh-nen:#e6f4ed;
+  --ho:#9a6400;  --ho-nen:#fdf3dc;
+  --do:#a8253c;  --do-nen:#fdeaee;
+  --lam:#1668b3; --lam-nen:#e8f2fb;
+  --chu:#16202e; --chu2:#5a6b80; --chu3:#8d9bad;
+  --vien:#e3e9f0; --nen:#f4f6fa; --trang:#fff;
+  --bo:14px; --bo-nho:9px;
+  --do-bong:0 1px 2px rgba(21,42,78,.06),0 4px 14px rgba(21,42,78,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif;
+ background:var(--nen);color:var(--chu);line-height:1.55;padding:18px;
+ font-size:15px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:940px;margin:0 auto}
+
+/* ---------- DAU TRANG ---------- */
+.hd{background:linear-gradient(135deg,var(--navy),var(--navy2) 62%,var(--navy3));
+ color:#fff;border-radius:var(--bo);padding:24px 26px;margin-bottom:14px;
+ box-shadow:0 6px 22px rgba(21,42,78,.2);position:relative;overflow:hidden}
+.hd::after{content:"";position:absolute;right:-46px;top:-46px;width:190px;height:190px;
+ border-radius:50%;background:rgba(255,255,255,.055)}
+.hd .eb{font-size:11px;letter-spacing:2.6px;opacity:.8;text-transform:uppercase;
+ font-weight:600}
+.hd h1{font-size:26px;margin:7px 0 5px;font-weight:700;letter-spacing:-.3px;line-height:1.25}
+.hd .sub{font-size:13.5px;opacity:.93}
+.hd .sub b{font-weight:600}
+
+/* ---------- DAI CHON THANG ---------- */
+.thangs{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-bottom:14px}
+.thangs .nh{font-size:12px;color:var(--chu2);font-weight:600;margin-right:3px}
+.thangs a{text-decoration:none;font-size:13px;font-weight:600;padding:7px 15px;
+ border-radius:22px;border:1px solid var(--vien);color:var(--navy);background:var(--trang);
+ transition:.15s}
+.thangs a.on{background:var(--navy);color:#fff;border-color:var(--navy);
+ box-shadow:0 2px 8px rgba(21,42,78,.22)}
+.thangs a:hover{border-color:var(--navy3)}
+
+/* ---------- THE ---------- */
+.card{background:var(--trang);border-radius:var(--bo);padding:20px;
+ margin-bottom:14px;box-shadow:var(--do-bong);border:1px solid var(--vien)}
+.card h2{font-size:15px;color:var(--navy);margin-bottom:15px;font-weight:700;
+ display:flex;align-items:center;gap:8px;letter-spacing:-.1px}
+.card h2 .ico{font-size:16px}
+
+/* ---------- O SO LIEU (KPI) ---------- */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));
+ gap:11px;margin-bottom:14px}
+.kpi{background:var(--trang);border-radius:var(--bo-nho);padding:15px 16px;
+ box-shadow:var(--do-bong);border:1px solid var(--vien);border-top:3px solid var(--navy2)}
+.kpi .l{font-size:10.5px;color:var(--chu2);text-transform:uppercase;
+ letter-spacing:.7px;font-weight:700}
+.kpi .v{font-size:27px;font-weight:700;color:var(--navy);margin-top:4px;
+ letter-spacing:-.8px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi .n{font-size:11.5px;color:var(--chu3);margin-top:3px}
+
+/* ---------- HUY CHUONG / TOP ---------- */
+.top3{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:11px}
+.t3{border-radius:var(--bo-nho);padding:16px;text-align:center;border:1.5px solid;
+ background:var(--trang)}
+.t3.a1{background:linear-gradient(170deg,#fffdf2,#fff8dd);border-color:#e0b62c}
+.t3.a2{background:linear-gradient(170deg,#fbfcfd,#f0f3f7);border-color:#b3bdc9}
+.t3.a3{background:linear-gradient(170deg,#fffaf5,#fdefe2);border-color:#d09461}
+.t3 .m{font-size:29px;line-height:1}
+.t3 .n{font-weight:700;margin:6px 0 3px;font-size:14.5px;color:var(--navy)}
+.t3 .s{font-size:12px;color:var(--chu2);line-height:1.6}
+.t3 .s b{color:var(--navy);font-size:14px}
+
+/* ---------- BANG ---------- */
+.scroll{overflow-x:auto;border-radius:var(--bo-nho);border:1px solid var(--vien);
+ -webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{background:var(--navy2);color:#fff;padding:11px 8px;text-align:center;
+ font-weight:600;font-size:11.5px;letter-spacing:.3px;white-space:nowrap}
+th:nth-child(2){text-align:left}
+td{padding:9px 7px;border-bottom:1px solid var(--vien);text-align:center;
+ white-space:nowrap;font-variant-numeric:tabular-nums}
+th:nth-child(2),td:nth-child(2){text-align:left;font-weight:600;
+ min-width:172px;white-space:normal}
+th:nth-child(1),td:nth-child(1){width:52px}
+tbody tr:nth-child(even){background:#fafbfd}
+tbody tr:hover{background:var(--lam-nen)}
+tbody tr:last-child td{border-bottom:none}
+
+/* ---------- NHAN TRANG THAI ---------- */
+.tag{font-weight:700;border-radius:5px;padding:2.5px 8px;display:inline-block;
+ font-size:12.5px;white-space:nowrap}
+.tag.g{background:var(--xanh-nen);color:var(--xanh)}
+.tag.r{background:var(--do-nen);color:var(--do)}
+.tag.a{background:var(--ho-nen);color:var(--ho)}
+.tag.b{background:var(--lam-nen);color:var(--lam)}
+.muted{color:var(--chu3);font-style:italic}
+.xh{font-weight:700;color:var(--navy);font-size:14.5px}
+.ghi{font-size:11.5px;color:var(--chu3);font-weight:400;display:block;margin-top:1px}
+
+/* ---------- PHO DIEM ---------- */
+.pho{display:grid;grid-template-columns:158px 1fr 40px;gap:10px;align-items:center;
+ margin-bottom:8px;font-size:13px}
+.pho .nm{color:var(--chu2);font-weight:500}
+.pho b{text-align:right;font-variant-numeric:tabular-nums;color:var(--navy)}
+.bar{height:9px;background:#eef1f6;border-radius:5px;overflow:hidden}
+.bar>i{display:block;height:100%;border-radius:5px;
+ background:linear-gradient(90deg,var(--navy2),var(--navy3))}
+
+/* ---------- TEN BAM DUOC ---------- */
+.nx{cursor:pointer;color:var(--navy);border-bottom:1.5px dotted var(--navy3);
+ padding-bottom:1px}
+.nx:hover{color:var(--lam);border-color:var(--lam)}
+.hint{font-size:12.5px;color:var(--chu2);margin-bottom:12px;
+ background:var(--lam-nen);border-left:3px solid var(--lam);
+ padding:9px 13px;border-radius:0 7px 7px 0}
+
+/* ---------- GHI CHU ---------- */
+.note{background:var(--lam-nen);border-left:4px solid var(--navy2);
+ border-radius:0 var(--bo-nho) var(--bo-nho) 0;padding:13px 16px;font-size:13px;
+ color:var(--chu);line-height:1.7}
+.warn{background:var(--ho-nen);border-left:4px solid #d99a00;border-radius:0 7px 7px 0;
+ padding:11px 14px;margin-bottom:8px;font-size:13.5px}
+.legend{font-size:12px;color:var(--chu2);margin-top:13px;line-height:2}
+.legend code{background:var(--nen);padding:2.5px 8px;border-radius:5px;
+ font-family:inherit;font-weight:700;color:var(--navy);font-size:11.5px}
+.foot{text-align:center;color:var(--chu3);font-size:11.5px;margin-top:22px;
+ padding-top:15px;border-top:1px solid var(--vien);line-height:1.8}
+
+/* ---------- HOP THOAI HO SO ---------- */
+.ov{position:fixed;inset:0;background:rgba(11,22,40,.62);display:none;
+ align-items:flex-start;justify-content:center;padding:16px;z-index:99;
+ overflow-y:auto;backdrop-filter:blur(3px)}
+.ov.on{display:flex}
+.dlg{background:var(--trang);border-radius:var(--bo);max-width:600px;width:100%;
+ box-shadow:0 18px 55px rgba(0,0,0,.32);margin:0 auto;overflow:hidden;
+ max-height:calc(100vh - 32px);display:flex;flex-direction:column}
+.dlg .dh{flex-shrink:0}
+.dlg .noi{overflow-y:auto;-webkit-overflow-scrolling:touch}
+.dh{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;
+ padding:18px 22px;display:flex;justify-content:space-between;
+ align-items:flex-start;gap:12px}
+.dh .nm{font-size:19px;font-weight:700;letter-spacing:-.3px}
+.dh .mt{font-size:12.5px;opacity:.88;margin-top:3px}
+.dh .x{background:rgba(255,255,255,.18);border:0;color:#fff;font-size:20px;
+ width:33px;height:33px;border-radius:9px;cursor:pointer;flex-shrink:0;line-height:1}
+.dh .x:hover{background:rgba(255,255,255,.32)}
+.db{padding:18px 22px}
+.ds{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:9px;
+ padding:16px 22px 0}
+.ds div{background:var(--nen);border-radius:var(--bo-nho);padding:11px 8px;
+ text-align:center;border:1px solid var(--vien)}
+.ds .l{font-size:10px;color:var(--chu2);text-transform:uppercase;
+ letter-spacing:.5px;font-weight:700}
+.ds .v{font-size:19px;font-weight:700;color:var(--navy);margin-top:2px;
+ font-variant-numeric:tabular-nums;line-height:1.2}
+
+/* ---------- KHOI TRONG HO SO ---------- */
+.kh{margin-top:18px;padding-top:16px;border-top:1px solid var(--vien)}
+.kh:first-child{margin-top:0;padding-top:0;border-top:none}
+.kh h3{font-size:12.5px;color:var(--chu2);text-transform:uppercase;
+ letter-spacing:.9px;margin-bottom:11px;font-weight:700;
+ display:flex;align-items:center;gap:7px}
+.nxbox{background:var(--nen);border-radius:var(--bo-nho);padding:14px 16px;
+ font-size:14.5px;line-height:1.75;border:1px solid var(--vien)}
+
+/* ---------- LICH DI HOC ---------- */
+.lich{display:flex;flex-wrap:wrap;gap:7px}
+.bu{width:58px;border-radius:8px;padding:7px 3px;text-align:center;
+ border:1.5px solid;font-size:11px;line-height:1.35}
+.bu .d{font-weight:700;font-size:12.5px}
+.bu.co{background:var(--xanh-nen);border-color:#9ed3ba;color:var(--xanh)}
+.bu.vang{background:var(--do-nen);border-color:#eeaab7;color:var(--do)}
+.bu.chua{background:var(--nen);border-color:var(--vien);color:var(--chu3)}
+
+/* ---------- BIEU DO COT (diem KT) ---------- */
+/* Nen ke ngang giup phan biet cot khi may cot CAO BANG NHAU (vd 4 diem deu 10)
+   — khong co nen thi bon cot 10 diem nhin nhu MOT KHOI LIEN, mat y nghia bieu do */
+.cot{display:flex;align-items:flex-end;gap:11px;height:130px;padding:0 4px;
+ border-bottom:2px solid var(--navy3);margin-bottom:7px;position:relative;
+ background:repeating-linear-gradient(to top,transparent,transparent 24px,
+ var(--vien) 24px,var(--vien) 25px)}
+.cot .c{flex:1;display:flex;flex-direction:column;justify-content:flex-end;
+ align-items:center;height:100%;position:relative;z-index:1}
+.cot .c .sv{font-size:12.5px;font-weight:700;color:var(--navy);margin-bottom:3px;
+ font-variant-numeric:tabular-nums}
+.cot .c .th{width:100%;max-width:46px;border-radius:6px 6px 0 0;min-height:4px;
+ background:linear-gradient(180deg,var(--navy3),var(--navy2));
+ box-shadow:0 -1px 0 rgba(255,255,255,.55) inset}
+.cot .c.thap .th{background:linear-gradient(180deg,#d4657c,var(--do))}
+.cot .c.cao .th{background:linear-gradient(180deg,#3aa87a,var(--xanh))}
+.cot-nhan{display:flex;gap:11px;padding:0 4px}
+.cot-nhan span{flex:1;text-align:center;font-size:11px;color:var(--chu2);font-weight:600}
+
+/* --- tom tat BAI TAP AZOTA trong ho so tung em (them 08/09) --- */
+.bt-tom{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:12px}
+.bt-tom>div{flex:1;min-width:96px;background:var(--nen2,#f4f6fa);
+  border:1px solid var(--vien,#e6ebf2);border-radius:9px;padding:8px 10px}
+.bt-tom .l{display:block;font-size:10.5px;color:var(--chu2);
+  text-transform:uppercase;letter-spacing:.4px;font-weight:700;margin-bottom:3px}
+.bt-tom .v{display:block;font-size:15px;font-weight:800;color:var(--chu1,#152a4e)}
+
+
+/* ---------- VI TRI TRONG LOP ---------- */
+.vt{position:relative;height:38px;margin:6px 0 4px}
+.vt .day{position:absolute;left:0;right:0;top:15px;height:8px;border-radius:4px;
+ background:linear-gradient(90deg,#e8ecf2,#d3dae4)}
+.vt .con{position:absolute;top:6px;width:3px;height:26px;border-radius:2px;
+ background:var(--navy);transform:translateX(-50%)}
+.vt .con::after{content:"Con";position:absolute;top:-15px;left:50%;
+ transform:translateX(-50%);font-size:10px;font-weight:700;color:var(--navy);
+ white-space:nowrap}
+.vt .tb{position:absolute;top:9px;width:2px;height:20px;background:var(--chu3);
+ transform:translateX(-50%)}
+.vt-nhan{display:flex;justify-content:space-between;font-size:11px;color:var(--chu3)}
+
+/* ---------- IN GIAY ---------- */
+@media print{
+ body{background:#fff;padding:0;font-size:12px}
+ .card,.kpi{box-shadow:none;border:1px solid #ccc}
+ .hd{background:var(--navy)!important;-webkit-print-color-adjust:exact;
+  print-color-adjust:exact}
+ .ov,.hint,.thangs{display:none!important}
+ .nx{border:none;color:inherit}
+ table{font-size:10.5px}th{font-size:9.5px}
+ .card{page-break-inside:avoid}
+}
+
+/* ---------- DIEN THOAI ---------- */
+@media(max-width:640px){
+ body{padding:10px;font-size:14.5px}
+ .hd{padding:19px}.hd h1{font-size:21px}.hd .sub{font-size:12.5px}
+ .card{padding:15px}
+ .kpis{grid-template-columns:repeat(2,1fr);gap:9px}
+ .kpi{padding:12px 13px}.kpi .v{font-size:23px}
+ .pho{grid-template-columns:112px 1fr 32px;font-size:12.5px}
+ table{font-size:12.5px}
+ th:nth-child(2),td:nth-child(2){min-width:140px}
+ .dlg{max-width:100%}.db,.ds{padding-left:15px;padding-right:15px}
+ .dh{padding:15px}.dh .nm{font-size:17px}
+ .bu{width:52px}
+ .cot{height:112px;gap:8px}.cot-nhan{gap:8px}
+}
+@media(max-width:380px){
+ .kpis{grid-template-columns:1fr}
+}
+</style></head><body><div class="wrap">
+
+<div class="hd">
+ <div class="eb">Trung tâm Mapstudy Hạ Long</div>
+ <h1>Báo cáo học tập môn Vật lí — Lớp 11E</h1>
+ <div class="sub"><b>Tháng 11/2026</b> &nbsp;•&nbsp; Cô Minh Anh
+  &nbsp;•&nbsp; Ca học: 17H T2,T5</div>
+</div>
+
+
+<div class="kpis"><div class="kpi"><div class="l">Sĩ số</div><div class="v">27</div><div class="n">8 buổi học trong tháng</div></div><div class="kpi"><div class="l">Điểm thi TB</div><div class="v">7,97</div><div class="n">cao nhất 9,5 · thấp nhất 5,5</div></div><div class="kpi"><div class="l">Số em có điểm</div><div class="v">26/27</div><div class="n">đã dự thi</div></div><div class="kpi"><div class="l">Chuyên cần TB</div><div class="v">78%</div><div class="n">toàn lớp</div></div></div>
+
+<div class="card"><h2><span class="ico">🏆</span>Top 3 của lớp</h2><div class="top3"><div class="t3 a1"><div class="m">🥇</div><div class="n">HÀ ANH TUẤN</div><div class="s">Điểm xếp hạng <b>9,09</b><br>thi 9,5 · KT — · chuyên cần 62%</div></div><div class="t3 a2"><div class="m">🥈</div><div class="n">TRẦN NGỌC HÀ VY</div><div class="s">Điểm xếp hạng <b>8,76</b><br>thi 9 · KT 7,93 · chuyên cần 88%</div></div><div class="t3 a3"><div class="m">🥉</div><div class="n">HOÀNG ĐÌNH NAM</div><div class="s">Điểm xếp hạng <b>8,65</b><br>thi 9 · KT 7,38 · chuyên cần 88%</div></div></div></div><div class="card"><h2><span class="ico">📊</span>Phổ điểm thi khảo sát</h2><div class="pho"><span class="nm">Giỏi (≥9,0)</span><span class="bar"><i style="width:31%"></i></span><b>4</b></div><div class="pho"><span class="nm">Khá (8,0–8,9)</span><span class="bar"><i style="width:100%"></i></span><b>13</b></div><div class="pho"><span class="nm">TB khá (6,5–7,9)</span><span class="bar"><i style="width:54%"></i></span><b>7</b></div><div class="pho"><span class="nm">Trung bình (5,0–6,4)</span><span class="bar"><i style="width:15%"></i></span><b>2</b></div><div class="pho"><span class="nm">Yếu (&lt;5,0)</span><span class="bar"><i style="width:0%"></i></span><b>0</b></div><div class="pho"><span class="nm">Bỏ thi tháng</span><span class="bar"><i style="width:8%"></i></span><b>1</b></div></div><div class="card"><h2><span class="ico">ℹ️</span>Về ô «Bỏ thi tháng»</h2><div class="note">Con nào <b>không dự bài thi khảo sát tháng</b> thì ô điểm thi ghi <b>«Bỏ thi tháng»</b>. Khi tính điểm xếp hạng, phần điểm thi (70%) của con được tính là 0; phần bài tập và chuyên cần vẫn được ghi nhận đầy đủ như các bạn.</div></div>
+
+<div class="card"><h2><span class="ico">📋</span>Bảng kết quả chi tiết</h2>
+ <div class="hint">👉 Bấm vào <b>tên con</b> để xem hồ sơ học tập đầy đủ:
+  biểu đồ tiến bộ qua các tháng, điểm từng bài kiểm tra, lịch đi học
+  và nhận xét riêng của thầy cô.</div>
+ <div class="scroll"><table><thead><tr><th>Hạng</th><th>Họ và tên</th><th>Trường</th><th>Đi học</th><th>Chuyên cần</th><th>TB kiểm tra</th><th>Điểm thi</th><th>Xếp loại</th><th>Điểm xếp hạng</th></tr></thead><tbody><tr><td><span style="font-size:17px">🥇</span></td><td><span class="nx" data-i="0">HÀ ANH TUẤN</span></td><td>HG</td><td>5/8</td><td><span class="tag a">62%</span></td><td>—</td><td><span class="tag g">9,50</span></td><td>Xuất sắc</td><td><span class="xh">9,09</span></td></tr><tr><td><span style="font-size:17px">🥈</span></td><td><span class="nx" data-i="1">TRẦN NGỌC HÀ VY</span></td><td>HG</td><td>7/8</td><td><span class="tag g">88%</span></td><td>7,93</td><td><span class="tag g">9,00</span></td><td>Xuất sắc</td><td><span class="xh">8,76</span></td></tr><tr><td><span style="font-size:17px">🥉</span></td><td><span class="nx" data-i="2">HOÀNG ĐÌNH NAM</span></td><td>HG</td><td>7/8</td><td><span class="tag g">88%</span></td><td>7,38</td><td><span class="tag g">9,00</span></td><td>Xuất sắc</td><td><span class="xh">8,65</span></td></tr><tr><td>4</td><td><span class="nx" data-i="3">NGUYỄN MINH SƠN</span></td><td>NQ</td><td>7/8</td><td><span class="tag g">88%</span></td><td>8,18</td><td>8,75</td><td><span class="tag g">Giỏi</span></td><td><span class="xh">8,64</span></td></tr><tr><td>5</td><td><span class="nx" data-i="4">PHẠM GIA BẢO</span></td><td>NQ</td><td>7/8</td><td><span class="tag g">88%</span></td><td>8,32</td><td>8,50</td><td><span class="tag g">Giỏi</span></td><td><span class="xh">8,49</span></td></tr><tr><td>6</td><td><span class="nx" data-i="5">KIỀU GIA BẢO</span></td><td>VL</td><td>7/8</td><td><span class="tag g">88%</span></td><td>8,68</td><td>8,25</td><td>Tốt</td><td><span class="xh">8,39</span></td></tr><tr><td>7</td><td><span class="nx" data-i="6">LÊ DUY ANH</span></td><td>HG</td><td>6/8</td><td><span class="tag a">75%</span></td><td>8,33</td><td>8,50</td><td><span class="tag g">Giỏi</span></td><td><span class="xh">8,37</span></td></tr><tr><td>8</td><td><span class="nx" data-i="7">NGUYỄN BẢO LINH</span></td><td>CHL</td><td>6/6</td><td><span class="tag g">100%</span></td><td>7,5</td><td>8,25</td><td>Tốt</td><td><span class="xh">8,28</span></td></tr><tr><td>9</td><td><span class="nx" data-i="8">ĐẶNG TIẾN CƯỜNG</span></td><td>CHL</td><td>6/8</td><td><span class="tag a">75%</span></td><td>8,65</td><td>8,25</td><td>Tốt</td><td><span class="xh">8,26</span></td></tr><tr><td>10</td><td><span class="nx" data-i="9">NGÔ QUỲNH CHI</span></td><td>NQ</td><td>8/8</td><td><span class="tag g">100%</span></td><td>8,15</td><td>8,00</td><td>Tốt</td><td><span class="xh">8,23</span></td></tr><tr><td>11</td><td><span class="nx" data-i="10">MAI ĐỨC QUÂN</span></td><td>NQ</td><td>7/8</td><td><span class="tag g">88%</span></td><td>5,05</td><td><span class="tag g">9,00</span></td><td>Xuất sắc</td><td><span class="xh">8,19</span></td></tr><tr><td>12</td><td><span class="nx" data-i="11">PHẠM DUY KHÁNH</span></td><td>HG</td><td>7/8</td><td><span class="tag g">88%</span></td><td>6,3</td><td>8,50</td><td><span class="tag g">Giỏi</span></td><td><span class="xh">8,09</span></td></tr><tr><td>12</td><td><span class="nx" data-i="12">ĐẶNG QUỐC TRƯỢNG</span></td><td>ANH</td><td>6/8</td><td><span class="tag a">75%</span></td><td>9,55</td><td>7,75</td><td><span class="tag b">Khá</span></td><td><span class="xh">8,09</span></td></tr><tr><td>14</td><td><span class="nx" data-i="13">VŨ PHƯƠNG ANH</span></td><td>X</td><td>7/8</td><td><span class="tag g">88%</span></td><td>5,35</td><td>8,75</td><td><span class="tag g">Giỏi</span></td><td><span class="xh">8,07</span></td></tr><tr><td>15</td><td><span class="nx" data-i="14">PHẠM DUY THỊNH</span></td><td>VL</td><td>4/8</td><td><span class="tag r">50%</span></td><td>7,12</td><td>8,50</td><td><span class="tag g">Giỏi</span></td><td><span class="xh">7,87</span></td></tr><tr><td>16</td><td><span class="nx" data-i="15">TRẦN TUẤN DŨNG</span></td><td>HG</td><td>1/8</td><td><span class="tag r">12%</span></td><td>8,75</td><td>8,50</td><td><span class="tag g">Giỏi</span></td><td><span class="xh">7,83</span></td></tr><tr><td>17</td><td><span class="nx" data-i="16">PHẠM ANH TUẤN</span></td><td>NQ</td><td>7/8</td><td><span class="tag g">88%</span></td><td>5,88</td><td>8,00</td><td>Tốt</td><td><span class="xh">7,65</span></td></tr><tr><td>18</td><td><span class="nx" data-i="17">TRẦN THỨC HÀO</span></td><td>VL</td><td>8/8</td><td><span class="tag g">100%</span></td><td>5,99</td><td>7,50</td><td><span class="tag b">Khá</span></td><td><span class="xh">7,45</span></td></tr><tr><td>19</td><td><span class="nx" data-i="18">NGUYỄN VĂN ANH MINH</span></td><td>HG</td><td>6/8</td><td><span class="tag a">75%</span></td><td>5,38</td><td>8,00</td><td>Tốt</td><td><span class="xh">7,43</span></td></tr><tr><td>20</td><td><span class="nx" data-i="19">PHẠM THU PHƯƠNG</span></td><td>HG</td><td>7/8</td><td><span class="tag g">88%</span></td><td>8,22</td><td>6,75</td><td>Trung bình khá</td><td><span class="xh">7,24</span></td></tr><tr><td>21</td><td><span class="nx" data-i="20">VŨ NGỌC PHƯƠNG ANH</span></td><td>NQ</td><td>7/8</td><td><span class="tag g">88%</span></td><td>8,89</td><td>6,50</td><td>Trung bình khá</td><td><span class="xh">7,20</span></td></tr><tr><td>22</td><td><span class="nx" data-i="21">NGUYỄN TRỌNG DUY HƯNG</span></td><td>VL</td><td>6/8</td><td><span class="tag a">75%</span></td><td>6,52</td><td>7,10</td><td><span class="tag b">Khá</span></td><td><span class="xh">7,02</span></td></tr><tr><td>23</td><td><span class="nx" data-i="22">NGUYỄN VŨ THIÊN GIANG</span></td><td>CHL</td><td>8/8</td><td><span class="tag g">100%</span></td><td>8,25</td><td>6,00</td><td>Trung bình</td><td><span class="xh">6,85</span></td></tr><tr><td>24</td><td><span class="nx" data-i="23">NGUYỄN TRẦN HUYỀN TRANG</span></td><td>VL</td><td>4/8</td><td><span class="tag r">50%</span></td><td>4,45</td><td>7,75</td><td><span class="tag b">Khá</span></td><td><span class="xh">6,82</span></td></tr><tr><td>25</td><td><span class="nx" data-i="24">NGUYỄN ANH THƯ</span></td><td>NQ</td><td>6/8</td><td><span class="tag a">75%</span></td><td>4,38</td><td>7,00</td><td><span class="tag b">Khá</span></td><td><span class="xh">6,53</span></td></tr><tr><td>26</td><td><span class="nx" data-i="25">VŨ ĐỨC HẢI</span></td><td>VL</td><td>6/8</td><td><span class="tag a">75%</span></td><td>7,52</td><td>5,50</td><td>Trung bình</td><td><span class="xh">6,10</span></td></tr><tr><td>27</td><td><span class="nx" data-i="26">LẠI BẢO THÁI</span></td><td>HG</td><td>3/8</td><td><span class="tag r">38%</span></td><td>—</td><td><span class="tag a">Bỏ thi tháng</span></td><td><span class="muted">Bỏ thi tháng</span></td><td><span class="xh">0,47</span></td></tr></tbody></table></div>
+ <div class="legend"><code>Điểm xếp hạng</code> = thi 70% + bài tập về nhà 20% + chuyên cần 10%; em bỏ thi tháng tính phần thi bằng 0<br><code>Chuyên cần</code> tính từ buổi con bắt đầu học, không tính các buổi trước khi vào lớp<br><code>Xếp loại</code> theo điểm thi: Giỏi ≥9,0 · Khá 8,0–8,9 · TB khá 6,5–7,9 · Trung bình 5,0–6,4 · Yếu &lt;5,0</div>
+</div>
+
+<div class="foot">Trung tâm Mapstudy Hạ Long · Tổng hợp ngày 03/12/2026<br>
+Nguồn: bảng điểm danh &amp; bảng điểm Tháng 11/2026 của giáo viên</div>
+</div>
+
+<div class="ov" id="ov">
+ <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dnm">
+  <div class="dh">
+   <div><div class="nm" id="dnm"></div><div class="mt" id="dmt"></div></div>
+   <button class="x" id="dx" aria-label="Đóng">&times;</button>
+  </div>
+  <div class="noi"><div class="ds" id="dds"></div>
+  <div class="db" id="ddb"></div></div>
+ </div>
+</div>
+
+<script>
+var HS = [{"ten": "HÀ ANH TUẤN", "nx": "Tiếp thu tốt, thái độ học nghiêm túc, con có tiến bộ so với tháng trước. Cần phát huy", "thi": 9.5, "tbkt": null, "kt": [], "hang": 1, "siso": 27, "xl": "Xuất sắc", "xh": 9.09, "cc": 62, "comat": 5, "mauso": 8, "buoi": ["X", "P", "X", "P", "X", "P", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["5", "11", "19"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 8.75, "tb": 5.31, "hang": 2, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 9.75, "tb": 7.16, "hang": 2, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 5.85, "tb": 7.65, "hang": 18, "siso": 26, "lop": "11E"}], "vt": {"pct": 100, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "TRẦN NGỌC HÀ VY", "nx": "Tiếp thu khá tốt, ngoan, chịu khó ghi chép và làm bài tập đầy đủ", "thi": 9.0, "tbkt": 7.93, "kt": [7.25, 8.6], "hang": 2, "siso": 27, "xl": "Xuất sắc", "xh": 8.76, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["X", "X", "X", "X", "X", "K", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["19"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 8.0, "tb": 5.31, "hang": 3, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 6.75, "tb": 7.16, "hang": 15, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 8.35, "tb": 7.65, "hang": 6, "siso": 26, "lop": "11E"}], "vt": {"pct": 88, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "HOÀNG ĐÌNH NAM", "nx": "Tiếp thu tốt, con có tiến bộ so với tháng trước, tuy nhiên vẫn còn mất tập trung trong giờ. Cần cải thiện để tiến bộ hơn", "thi": 9.0, "tbkt": 7.38, "kt": [9.0, 8.83, 4.3], "hang": 3, "siso": 27, "xl": "Xuất sắc", "xh": 8.65, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["X", "X", "X", "X", "X", "X", "K", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["23"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 5.25, "tb": 5.31, "hang": 11, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 7.25, "tb": 7.16, "hang": 13, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 8.0, "tb": 7.65, "hang": 9, "siso": 26, "lop": "11E"}], "vt": {"pct": 88, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "NGUYỄN MINH SƠN", "nx": "Tiếp thu tốt, ý thức học tập tốt, con có tiến bộ so với tháng trước. Cần phát huy và cẩn thận hơn trong làm bài", "thi": 8.75, "tbkt": 8.18, "kt": [9.5, 8.17, 7.7, 7.35], "hang": 4, "siso": 27, "xl": "Giỏi", "xh": 8.64, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["X", "X", "X", "X", "K", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["16"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 6.5, "tb": 5.31, "hang": 8, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 9.0, "tb": 7.16, "hang": 5, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 7.35, "tb": 7.65, "hang": 11, "siso": 26, "lop": "11E"}], "vt": {"pct": 80, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "PHẠM GIA BẢO", "nx": "Thái độ học của con rất tốt, điểm thi tháng này khá, cần phát huy", "thi": 8.5, "tbkt": 8.32, "kt": [9.5, 8.67, 8.25, 6.85], "hang": 5, "siso": 27, "xl": "Giỏi", "xh": 8.49, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["X", "X", "X", "X", "K", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["16"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 9/2026", "thi": 9.5, "tb": 7.16, "hang": 1, "siso": 26, "lop": "11E"}], "vt": {"pct": 60, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 2, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "KIỀU GIA BẢO", "nx": "Tiếp thu rất tốt, chịu khó làm BTVN và ghi chép bài đầy đủ. Cần phát huy ( thái độ học rất tốt )", "thi": 8.25, "tbkt": 8.68, "kt": [8.25, 9.1], "hang": 6, "siso": 27, "xl": "Tốt", "xh": 8.39, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["X", "X", "X", "X", "X", "K", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["19"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 7.75, "tb": 5.31, "hang": 4, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 9.5, "tb": 7.16, "hang": 4, "siso": 26, "lop": "11E"}], "vt": {"pct": 48, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "LÊ DUY ANH", "nx": "Con chưa tập trung trong giờ, vẫn còn nói chuyện với bạn( Phụ huynh để ý con sử dụng điện thoại nhiều ảnh hưởng đến học tập", "thi": 8.5, "tbkt": 8.33, "kt": [7.75, 9.5, 7.75], "hang": 7, "siso": 27, "xl": "Giỏi", "xh": 8.37, "cc": 75, "comat": 6, "mauso": 8, "buoi": ["X", "X", "K", "P", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["9", "11"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 5.25, "tb": 5.31, "hang": 13, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 8.45, "tb": 7.16, "hang": 7, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 9.1, "tb": 7.65, "hang": 3, "siso": 26, "lop": "11E"}], "vt": {"pct": 60, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "NGUYỄN BẢO LINH", "nx": "Tuy con mới vào học nhưng đã theo kịp lớp, điểm thi tháng này tốt. Cần phát huy", "thi": 8.25, "tbkt": 7.5, "kt": [7.5], "hang": 8, "siso": 27, "xl": "Tốt", "xh": 8.28, "cc": 100, "comat": 6, "mauso": 6, "buoi": ["-", "-", "X", "X", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": [], "gop": false, "dalop": null, "moc": [], "vt": {"pct": 48, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 0, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "ĐẶNG TIẾN CƯỜNG", "nx": "Con học ổn, trên lớp tiếp thu tốt, hiểu bài và làm bài tập tốt. Cần phát huy", "thi": 8.25, "tbkt": 8.65, "kt": [8.0, 9.3], "hang": 9, "siso": 27, "xl": "Tốt", "xh": 8.26, "cc": 75, "comat": 6, "mauso": 8, "buoi": ["X", "X", "X", "P", "X", "X", "P", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["11", "23"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 5.0, "tb": 5.31, "hang": 14, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 5.6, "tb": 7.16, "hang": 19, "siso": 26, "lop": "11E"}], "vt": {"pct": 48, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "NGÔ QUỲNH CHI", "nx": "Con tiếp thu khá tốt, cẩn thận, chăm chỉ, có tiến bộ so với tháng trước. Cần luyện tập nhiều hơn để tiến bộ hơn nữa", "thi": 8.0, "tbkt": 8.15, "kt": [7.25, 10.0, 6.1, 9.25], "hang": 10, "siso": 27, "xl": "Tốt", "xh": 8.23, "cc": 100, "comat": 8, "mauso": 8, "buoi": ["X", "X", "X", "X", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": [], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 5.25, "tb": 5.31, "hang": 12, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 8.25, "tb": 7.16, "hang": 8, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 5.85, "tb": 7.65, "hang": 16, "siso": 26, "lop": "11E"}], "vt": {"pct": 36, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "MAI ĐỨC QUÂN", "nx": "Con có tiến bộ so với tháng trước, có trật tự trong giờ, cần duy trì sự tập trung. Cần phát huy", "thi": 9.0, "tbkt": 5.05, "kt": [5.25, 3.3, 6.6], "hang": 11, "siso": 27, "xl": "Xuất sắc", "xh": 8.19, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["K", "X", "X", "X", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["2"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 9/2026", "thi": 4.25, "tb": 7.16, "hang": 24, "siso": 26, "lop": "11E"}], "vt": {"pct": 88, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "PHẠM DUY KHÁNH", "nx": "Tiếp thu khá tốt, con có tiến bộ so với tháng trước. Cần phát huy", "thi": 8.5, "tbkt": 6.3, "kt": [8.0, 4.6], "hang": 12, "siso": 27, "xl": "Giỏi", "xh": 8.09, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["X", "X", "X", "X", "X", "K", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["19"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 3.25, "tb": 5.31, "hang": 20, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 6.0, "tb": 7.16, "hang": 21, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 7.1, "tb": 7.65, "hang": 15, "siso": 26, "lop": "11E"}], "vt": {"pct": 60, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "ĐẶNG QUỐC TRƯỢNG", "nx": "Tiếp thu ổn, con còn mất tập trung và nói chuyện trong giờ gây mất trật tự. Tuy nhiên điểm thi tháng này bị tụt, cần xem lại để rút kinh nghiệm", "thi": 7.75, "tbkt": 9.55, "kt": [9.5, 9.6], "hang": 12, "siso": 27, "xl": "Khá", "xh": 8.09, "cc": 75, "comat": 6, "mauso": 8, "buoi": ["X", "X", "X", "X", "K", "K", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["16", "19"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 2.6, "tb": 5.31, "hang": 21, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 7.0, "tb": 7.16, "hang": 17, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 8.25, "tb": 7.65, "hang": 7, "siso": 26, "lop": "11E"}], "vt": {"pct": 28, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "VŨ PHƯƠNG ANH", "nx": "Thái độ học tập rất tốt, theo kịp lớp, tiếp thu tốt. Cần phát huy", "thi": 8.75, "tbkt": 5.35, "kt": [8.0, 2.7], "hang": 14, "siso": 27, "xl": "Giỏi", "xh": 8.07, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["X", "X", "X", "X", "X", "K", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["19"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 9/2026", "thi": 7.5, "tb": 7.16, "hang": 14, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 9.25, "tb": 7.65, "hang": 2, "siso": 26, "lop": "11E"}], "vt": {"pct": 80, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 2, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "PHẠM DUY THỊNH", "nx": "Tiếp thu tốt, con có tiến bộ so với tháng trước, cần cố gắng luyện tập và cẩn thận trong làm bài tập", "thi": 8.5, "tbkt": 7.12, "kt": [7.0, 8.25, 6.1], "hang": 15, "siso": 27, "xl": "Giỏi", "xh": 7.87, "cc": 50, "comat": 4, "mauso": 8, "buoi": ["K", "X", "K", "X", "K", "X", "K", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["2", "9", "16", "23"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 1.2, "tb": 5.31, "hang": 23, "siso": 25, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 7.35, "tb": 7.65, "hang": 14, "siso": 26, "lop": "11E"}], "vt": {"pct": 60, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "TRẦN TUẤN DŨNG", "nx": "Tiếp thu ổn, con cần đi học đầy đủ hơn để theo kịp bài các bạn trên lớp", "thi": 8.5, "tbkt": 8.75, "kt": [8.75], "hang": 16, "siso": 27, "xl": "Giỏi", "xh": 7.83, "cc": 12, "comat": 1, "mauso": 8, "buoi": ["K", "K", "K", "X", "K", "K", "K", "K"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["2", "5", "9", "16", "19", "23", "30"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 9/2026", "thi": 9.0, "tb": 7.16, "hang": 9, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 8.1, "tb": 7.65, "hang": 10, "siso": 26, "lop": "11E"}], "vt": {"pct": 60, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "PHẠM ANH TUẤN", "nx": "Tiếp thu khá tốt, ngoan, chịu khó ghi chép và làm bài tập đầy đủ. Tuy nhiên điểm thi tháng này bị tụt, cần xem lại để rút kinh nghiệm", "thi": 8.0, "tbkt": 5.88, "kt": [4.75, 7.0], "hang": 17, "siso": 27, "xl": "Tốt", "xh": 7.65, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["X", "K", "X", "X", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["5"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 7.0, "tb": 5.31, "hang": 5, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 9.29, "tb": 7.16, "hang": 6, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 8.5, "tb": 7.65, "hang": 5, "siso": 26, "lop": "11E"}], "vt": {"pct": 36, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "TRẦN THỨC HÀO", "nx": "Con đang tiến bộ dần, đã theo kịp tiến độ của lớp, tuy nhiên trên lớp con chưa tập trung học, cần chăm chỉ và tập trung hơn", "thi": 7.5, "tbkt": 5.99, "kt": [6.75, 5.8, 3.3, 8.1], "hang": 18, "siso": 27, "xl": "Khá", "xh": 7.45, "cc": 100, "comat": 8, "mauso": 8, "buoi": ["X", "X", "X", "X", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": [], "gop": false, "dalop": null, "moc": [{"t": "Tháng 10/2026", "thi": 7.35, "tb": 7.65, "hang": 12, "siso": 26, "lop": "11E"}], "vt": {"pct": 24, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 1, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "NGUYỄN VĂN ANH MINH", "nx": "Tiếp thu ổn, con hơi trầm, cần cố gắng hơn nữa", "thi": 8.0, "tbkt": 5.38, "kt": [6.25, 4.5], "hang": 19, "siso": 27, "xl": "Tốt", "xh": 7.43, "cc": 75, "comat": 6, "mauso": 8, "buoi": ["K", "X", "X", "X", "X", "K", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["2", "19"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 3.45, "tb": 5.31, "hang": 19, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 5.2, "tb": 7.16, "hang": 20, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 7.25, "tb": 7.65, "hang": 13, "siso": 26, "lop": "11E"}], "vt": {"pct": 36, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "PHẠM THU PHƯƠNG", "nx": "Tiếp thu tốt, ngoan, cần làm bài tập nhiều để nâng cao điểm số. Tuy nhiên điểm thi tháng này bị tụt, cần xem lại để rút kinh nghiệm", "thi": 6.75, "tbkt": 8.22, "kt": [9.25, 8.3, 7.1], "hang": 20, "siso": 27, "xl": "Trung bình khá", "xh": 7.24, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["K", "X", "X", "X", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["2"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 7.25, "tb": 5.31, "hang": 5, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 8.95, "tb": 7.16, "hang": 3, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 8.85, "tb": 7.65, "hang": 4, "siso": 26, "lop": "11E"}], "vt": {"pct": 12, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "VŨ NGỌC PHƯƠNG ANH", "nx": "Con có cố gắng, thái độ học tốt. Tuy nhiên điểm thi tháng này bị tụt, cần xem lại để rút kinh nghiệm", "thi": 6.5, "tbkt": 8.89, "kt": [9.67, 8.25, 8.75], "hang": 21, "siso": 27, "xl": "Trung bình khá", "xh": 7.2, "cc": 88, "comat": 7, "mauso": 8, "buoi": ["X", "P", "X", "X", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["5"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 3.85, "tb": 5.31, "hang": 17, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 7.0, "tb": 7.16, "hang": 16, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 8.1, "tb": 7.65, "hang": 8, "siso": 26, "lop": "11E"}], "vt": {"pct": 8, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "NGUYỄN TRỌNG DUY HƯNG", "nx": "Tiếp thu khá tốt, ngoan, chịu khó ghi chép và làm bài tập đầy đủ", "thi": 7.1, "tbkt": 6.52, "kt": [8.0, 5.8, 5.75], "hang": 22, "siso": 27, "xl": "Khá", "xh": 7.02, "cc": 75, "comat": 6, "mauso": 8, "buoi": ["X", "X", "K", "K", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["9", "11"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 5.75, "tb": 5.31, "hang": 9, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 7.25, "tb": 7.16, "hang": 11, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 5.75, "tb": 7.65, "hang": 17, "siso": 26, "lop": "11E"}], "vt": {"pct": 20, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "NGUYỄN VŨ THIÊN GIANG", "nx": "Tiếp thu khá tốt, chịu khó ghi chép và làm bài tập đầy đủ", "thi": 6.0, "tbkt": 8.25, "kt": [9.0, 8.75, 7.0], "hang": 23, "siso": 27, "xl": "Trung bình", "xh": 6.85, "cc": 100, "comat": 8, "mauso": 8, "buoi": ["X", "X", "X", "X", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": [], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 3.85, "tb": 5.31, "hang": 18, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 1.85, "tb": 7.16, "hang": 25, "siso": 26, "lop": "11E"}], "vt": {"pct": 4, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "NGUYỄN TRẦN HUYỀN TRANG", "nx": "Con đang tiến bộ dần, thái độ học rất tốt, ngoan, chịu khó nghe giảng và làm bài tập", "thi": 7.75, "tbkt": 4.45, "kt": [4.45], "hang": 24, "siso": 27, "xl": "Khá", "xh": 6.82, "cc": 50, "comat": 4, "mauso": 8, "buoi": ["K", "K", "K", "K", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["2", "5", "9", "11"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 4.6, "tb": 5.31, "hang": 15, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 7.0, "tb": 7.16, "hang": 18, "siso": 26, "lop": "11E"}], "vt": {"pct": 28, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "NGUYỄN ANH THƯ", "nx": "Con cần chịu khó luyện tập thêm để nâng cao điểm số", "thi": 7.0, "tbkt": 4.38, "kt": [4.3, 4.45], "hang": 25, "siso": 27, "xl": "Khá", "xh": 6.53, "cc": 75, "comat": 6, "mauso": 8, "buoi": ["X", "K", "X", "X", "X", "K", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["5", "19"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 2.2, "tb": 5.31, "hang": 22, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 9.0, "tb": 7.16, "hang": 10, "siso": 26, "lop": "11E"}], "vt": {"pct": 16, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "VŨ ĐỨC HẢI", "nx": "Tiếp thu ổn, tháng này con đã tập trung, chịu khó nghe giảng và ghi chép bài hơn tháng trước. Chú ý đi học đầy đủ hơn.", "thi": 5.5, "tbkt": 7.52, "kt": [7.0, 9.3, 6.25], "hang": 26, "siso": 27, "xl": "Trung bình", "xh": 6.1, "cc": 75, "comat": 6, "mauso": 8, "buoi": ["X", "X", "P", "K", "X", "X", "X", "X"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["9", "11"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 4.25, "tb": 5.31, "hang": 16, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 3.75, "tb": 7.16, "hang": 23, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 5.85, "tb": 7.65, "hang": 19, "siso": 26, "lop": "11E"}], "vt": {"pct": 0, "min": 5.5, "max": 9.5, "tb": 7.97}, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": false}, {"ten": "LẠI BẢO THÁI", "nx": "Tiếp thu ổn, cần cố gắng luyện tập và cẩn thận trong làm bài tập. Tháng này con chưa tham gia thi tháng", "thi": null, "tbkt": null, "kt": [], "hang": 27, "siso": 27, "xl": "Bỏ thi tháng", "xh": 0.47, "cc": 38, "comat": 3, "mauso": 8, "buoi": ["P", "K", "X", "K", "X", "K", "X", "K"], "ngay": ["2", "5", "9", "11", "16", "19", "23", "30"], "nv": ["2", "5", "11", "19", "30"], "gop": false, "dalop": null, "moc": [{"t": "Tháng 8/2026", "thi": 8.85, "tb": 5.31, "hang": 1, "siso": 25, "lop": "11E"}, {"t": "Tháng 9/2026", "thi": 7.5, "tb": 7.16, "hang": 12, "siso": 26, "lop": "11E"}, {"t": "Tháng 10/2026", "thi": 9.1, "tb": 7.65, "hang": 1, "siso": 26, "lop": "11E"}], "vt": null, "chi_thi": false, "cu": 3, "btl": null, "btt": null, "bttb": null, "btd": null, "btct": [], "thi_giua": null, "bu": false, "bo": true}];
+var ov = document.getElementById('ov');
+function esc(s){var d=document.createElement('div');d.textContent=s==null?'':s;return d.innerHTML;}
+function sv(v){return v==null?'—':v.toFixed(2).replace('.',',');}
+function sg(v){return v==null?'—':(v.toFixed(2).replace(/0+$/,'').replace(/\.$/,'')).replace('.',',');}
+
+/* ---- 1. BIEU DO DIEM THI QUA CAC THANG ---- */
+function veTienBo(h){
+  if((!h.moc || h.moc.length<2) && h.cu){
+    /* Em DA hoc thang truoc nhung chua du 2 thang co diem thi -> KHONG duoc
+       noi "thang dau tien" (sai su that, T9 bat duoc o 12G). */
+    return '<div class="kh"><h3>📈 Tiến bộ qua các tháng</h3>'
+     +'<div class="note">Con chưa có đủ điểm thi của hai tháng để vẽ biểu đồ tiến bộ. '
+     +'Mục này sẽ hiện khi con có thêm điểm thi ở các tháng tiếp theo.</div></div>';
+  }
+  if(!h.moc || h.moc.length<2){
+    return '<div class="kh"><h3>📈 Tiến bộ qua các tháng</h3>'
+     +'<div class="note">Đây là <b>tháng đầu tiên</b> con học tại trung tâm nên chưa có '
+     +'tháng trước để so sánh. Từ tháng sau, mục này sẽ hiện biểu đồ tiến bộ của con.</div></div>';
+  }
+  var W=100, n=h.moc.length;
+  var pts=h.moc.map(function(m,i){
+    return {x: n===1?50:(i/(n-1))*W, y: m.thi, tb:m.tb, t:m.t, hang:m.hang, siso:m.siso};
+  });
+  /* Thang TU CO theo du lieu that. Co dinh 4..10 thi chenh 0,25 diem bi nen
+     thanh duong phang, phu huynh khong thay tien bo dau ca. */
+  var vals=[]; pts.forEach(function(p){vals.push(p.y); if(p.tb!=null)vals.push(p.tb);});
+  var lo=Math.min.apply(null,vals), hi=Math.max.apply(null,vals);
+  var bien=Math.max(0.55,(hi-lo)*0.42);        /* dem tren duoi cho de nhin */
+  var y0=Math.max(0,lo-bien), y1=Math.min(10,hi+bien);
+  if(y1-y0<1.1){ var g=(1.1-(y1-y0))/2; y0=Math.max(0,y0-g); y1=Math.min(10,y1+g); }
+  function ty(v){ return 100 - ((v-y0)/(y1-y0))*100; }
+  var dCon='', dTb='';
+  pts.forEach(function(p,i){
+    dCon += (i?' L':'M')+p.x.toFixed(1)+' '+ty(p.y).toFixed(1);
+    if(p.tb!=null) dTb += (i?' L':'M')+p.x.toFixed(1)+' '+ty(p.tb).toFixed(1);
+  });
+  var cham='';
+  pts.forEach(function(p){
+    cham += '<circle cx="'+p.x.toFixed(1)+'" cy="'+ty(p.y).toFixed(1)
+         +'" r="3.4" fill="#152a4e" stroke="#fff" stroke-width="1.6"/>';
+  });
+  var dau=pts[0].y, cuoi=pts[pts.length-1].y, ch=cuoi-dau;
+  var mui = ch>0.05 ? '<span class="tag g">▲ tăng '+sg(ch)+' điểm</span>'
+          : (ch<-0.05 ? '<span class="tag a">▼ giảm '+sg(-ch)+' điểm</span>'
+          : '<span class="tag b">■ giữ nguyên</span>');
+  var nhan='', bang='';
+  pts.forEach(function(p){
+    nhan += '<span style="flex:1;text-align:center;font-size:10.5px;color:#5a6b80;'
+         +'font-weight:600">'+esc(p.t)+'</span>';
+    bang += '<tr><td style="text-align:left;padding:6px 4px;font-size:12.5px">'+esc(p.t)+'</td>'
+         +'<td style="padding:6px 4px;font-weight:700;font-size:13px">'+sv(p.y)+'</td>'
+         +'<td style="padding:6px 4px;color:#5a6b80;font-size:12.5px">'+sv(p.tb)+'</td>'
+         +'<td style="padding:6px 4px;font-size:12.5px">'
+         +(p.hang?p.hang+'/'+p.siso:'—')+'</td></tr>';
+  });
+  return '<div class="kh"><h3>📈 Tiến bộ qua các tháng</h3>'
+   +'<div style="margin-bottom:10px">'+mui+'</div>'
+   +'<svg viewBox="0 0 100 100" preserveAspectRatio="none" '
+   +'style="width:100%;height:118px;background:#fafbfd;border:1px solid #e3e9f0;'
+   +'border-radius:9px;padding:0">'
+   +'<line x1="0" y1="'+ty((y0+y1)/2).toFixed(1)+'" x2="100" y2="'+ty((y0+y1)/2).toFixed(1)
+   +'" stroke="#e3e9f0" stroke-width=".6" stroke-dasharray="2 2"/>'
+   +(dTb?'<path d="'+dTb+'" fill="none" stroke="#8d9bad" stroke-width="1.4" '
+   +'stroke-dasharray="3 2" vector-effect="non-scaling-stroke"/>':'')
+   +'<path d="'+dCon+'" fill="none" stroke="#152a4e" stroke-width="2.4" '
+   +'vector-effect="non-scaling-stroke" stroke-linejoin="round"/>'+cham+'</svg>'
+   +'<div style="display:flex;justify-content:space-between;font-size:10px;'
+   +'color:#8d9bad;margin-top:3px"><span>thang điểm '+sg(y0)+' – '+sg(y1)+'</span></div>'
+   +'<div style="display:flex;margin-top:2px">'+nhan+'</div>'
+   +'<div style="font-size:11px;color:#8d9bad;margin-top:7px">'
+   +'<b style="color:#152a4e">──</b> điểm của con &nbsp;&nbsp;'
+   +'<b style="color:#8d9bad">- -</b> trung bình lớp</div>'
+   +'<table style="width:100%;margin-top:11px;border-collapse:collapse;font-size:12.5px">'
+   +'<thead><tr style="background:#f4f6fa">'
+   +'<th style="text-align:left;padding:6px 4px;font-size:10.5px;color:#5a6b80;'
+   +'background:none;letter-spacing:.4px">THÁNG</th>'
+   +'<th style="padding:6px 4px;font-size:10.5px;color:#5a6b80;background:none">CON</th>'
+   +'<th style="padding:6px 4px;font-size:10.5px;color:#5a6b80;background:none">TB LỚP</th>'
+   +'<th style="padding:6px 4px;font-size:10.5px;color:#5a6b80;background:none">HẠNG</th>'
+   +'</tr></thead><tbody>'+bang+'</tbody></table></div>';
+}
+
+/* ---- 2. BIEU DO COT 4 DIEM KIEM TRA ---- */
+function veKT(h){
+  var ds=(h.kt||[]).filter(function(x){return x!=null;});
+  if(!ds.length) return '';
+  var cot='',nhan='';
+  (h.kt||[]).forEach(function(v,i){
+    if(v==null){
+      cot+='<div class="c"><div class="sv" style="color:#8d9bad">—</div>'
+          +'<div class="th" style="height:3px;background:#e3e9f0"></div></div>';
+    }else{
+      var cls = v>=9?' cao':(v<6.5?' thap':'');
+      cot+='<div class="c'+cls+'"><div class="sv">'+sg(v)+'</div>'
+          +'<div class="th" style="height:'+Math.max(6,(v/10)*100)+'%"></div></div>';
+    }
+    nhan+='<span>Bài '+(i+1)+'</span>';
+  });
+  return '<div class="kh"><h3>📝 Điểm kiểm tra trên lớp</h3>'
+   +'<div class="cot">'+cot+'</div><div class="cot-nhan">'+nhan+'</div>'
+   +'<div style="font-size:11.5px;color:#8d9bad;margin-top:8px">'
+   +'Trung bình <b style="color:#152a4e">'+sv(h.tbkt)+'</b></div></div>';
+}
+
+/* ---- 2B. BAI TAP VE NHA AZOTA (thay yeu cau nhan manh 08/09) ---- */
+function veBaiTap(h){
+  if(!h.btct || !h.btct.length){
+    if(h.btd==null) return '';
+  }
+  var lam=0, tong=(h.btct||[]).length, cot='', nhan='';
+  (h.btct||[]).forEach(function(x,i){
+    var ten=x[0], v=x[1];
+    if(v==null){
+      /* Con CHUA LAM de nay. Phai THAY DUOC - cot cao 6% lan vao nen,
+         em khong lam bai nao thi bieu do trong tron, phu huynh tuong hong. */
+      cot+='<div class="c"><div class="sv" style="color:#b6c0cd;font-weight:700">–</div>'
+          +'<div class="th" style="height:14%;background:repeating-linear-gradient('
+          +'45deg,#e8edf4,#e8edf4 3px,#f6f8fb 3px,#f6f8fb 6px);'
+          +'border:1px dashed #cfd8e3"></div></div>';
+    }else{
+      lam++;
+      var cls = v>=9?' cao':(v<6.5?' thap':'');
+      cot+='<div class="c'+cls+'"><div class="sv">'+sg(v)+'</div>'
+          +'<div class="th" style="height:'+Math.max(6,(v/10)*100)+'%"></div></div>';
+    }
+    /* nhan phai la SO DE THAT, khong phai chi so vong lap */
+    nhan+='<span>'+esc(String(ten).replace(/^(Đề\s*Số|Đề|Bài)\s*/i,''))+'</span>';
+  });
+  var tom='';
+  if(h.btd!=null){
+    tom='<div class="bt-tom">'
+      +'<div><span class="l">Đã làm</span><span class="v">'+esc(h.btl||'—')
+      +(h.btt!=null?' <b>('+Math.round(h.btt)+'%)</b>':'')+'</span></div>'
+      +'<div><span class="l">Điểm TB bài đã làm</span><span class="v">'+sv(h.bttb)+'</span></div>'
+      +'<div><span class="l">Điểm bài tập</span><span class="v" style="color:'
+      +(h.btd>=8?'#1b8a5a':(h.btd<5?'#c0392b':'#152a4e'))+'">'+sv(h.btd)+'</span></div>'
+      +'</div>';
+  }
+  var loi='';
+  if(h.btd===0)
+    loi='<div class="warn" style="margin-top:9px;margin-bottom:0">'
+      +'Tháng này con <b>chưa làm bài tập nào</b> trên Azota nên phần điểm bài tập '
+      +'của con bằng 0. Bố mẹ nhắc con làm bài đều hơn giúp thầy cô nhé.</div>';
+  else if(h.btt!=null && h.btt<50)
+    loi='<div class="warn" style="margin-top:9px;margin-bottom:0">'
+      +'Con mới làm <b>'+esc(h.btl)+'</b> bài. Các bài con làm đạt <b>'+sv(h.bttb)
+      +'</b> điểm — con làm được, chỉ cần làm <b>đều hơn</b>.</div>';
+  var giai='<div style="font-size:11.5px;color:#8d9bad;margin-top:8px">'
+      +'Điểm bài tập = điểm trung bình các bài đã làm × tỉ lệ số bài làm. '
+      +'Cột mờ có dấu – là bài con <b>chưa làm</b>.</div>';
+  return '<div class="kh"><h3>📚 Bài tập về nhà trên Azota</h3>'
+   +tom
+   +(tong? '<div class="cot">'+cot+'</div><div class="cot-nhan">'+nhan+'</div>'+giai : '')
+   +loi+'</div>';
+}
+
+/* ---- 3. LICH DI HOC ---- */
+function veLich(h){
+  if(!h.ngay || !h.ngay.length) return '';
+  var o='';
+  h.ngay.forEach(function(d,i){
+    var v=h.buoi[i];
+    /* 01/10/2026: truoc chi hieu 'O' la vang -> 'P'/'K' (so diem danh tu T8)
+       hien thanh o XAM '·' = "chua vao lop", phu huynh khong thay buoi vang. */
+    var vg = (v==='O'||v==='K'||v==='P');
+    var cls = v==='X'?'co':(vg?'vang':'chua');
+    var ic  = v==='X'?'✓':(v==='P'?'P':(vg?'✗':'·'));
+    o+='<div class="bu '+cls+'"><div class="d">'+esc(d)+'</div>'+ic+'</div>';
+  });
+  var tom='<b style="color:#152a4e">'+h.comat+'/'+h.mauso+' buổi</b>'
+        +(h.cc!=null?' ('+h.cc+'%)':'');
+  var them='';
+  if(h.gop) them='<div style="font-size:11.5px;color:#8d9bad;margin-top:7px">'
+   +'Con '+esc(h.dalop||'học 2 lớp')+' — dải ô trên là lịch của <b>lớp này</b>, '
+   +'còn tỉ lệ '+tom+' là tổng hợp <b>cả hai lớp</b>.</div>';
+  var vang='';
+  if(h.nv && h.nv.length) vang='<div class="warn" style="margin-top:9px;margin-bottom:0">'
+   +'<b>Buổi con vắng:</b> '+esc(h.nv.join(', '))+'</div>';
+  return '<div class="kh"><h3>📅 Lịch đi học trong tháng</h3>'
+   +'<div class="lich">'+o+'</div>'
+   +'<div style="font-size:12.5px;color:#5a6b80;margin-top:9px">Đi học '+tom+'</div>'
+   +them+vang+'</div>';
+}
+
+/* ---- 4. VI TRI TRONG LOP ---- */
+function veViTri(h){
+  if(!h.vt) return '';
+  var v=h.vt, tbx = (v.max>v.min)? ((v.tb-v.min)/(v.max-v.min))*100 : 50;
+  return '<div class="kh"><h3>🎯 Vị trí trong lớp</h3>'
+   +'<div class="vt"><div class="day"></div>'
+   +'<div class="tb" style="left:'+tbx.toFixed(1)+'%"></div>'
+   +'<div class="con" style="left:'+v.pct+'%"></div></div>'
+   +'<div class="vt-nhan"><span>thấp nhất lớp '+sg(v.min)+'</span>'
+   +'<span>cao nhất lớp '+sg(v.max)+'</span></div>'
+   +'<div style="font-size:12.5px;color:#5a6b80;margin-top:9px">'
+   +'Điểm thi của con <b style="color:#152a4e">'+sv(h.thi)+'</b>'+(h.bu?' (thi bù)':'')
+   +(h.hang?' — xếp thứ <b style="color:#152a4e">'+h.hang+'/'+h.siso+'</b> lớp':'')
+   +'. Vạch xám là điểm trung bình lớp ('+sv(v.tb)+').</div></div>';
+}
+
+function mo(i){
+  var h=HS[i]; if(!h) return;
+  document.getElementById('dnm').textContent=h.ten;
+  document.getElementById('dmt').textContent=
+    /* em chua co diem thi: xl = null -> truoc in chu "null" duoi ten (T9) */
+    (h.hang?'Hạng '+h.hang+'/'+h.siso+' của lớp · ':'')+(h.xl||'Chưa có điểm thi tháng này');
+  /* Chi hien o NAO CO SO THAT. O toan dau gach ngang lam phu huynh tuong hong. */
+  var o=[];
+  if(h.thi!=null) o.push([h.bu?'Điểm thi (thi bù)':'Điểm thi',sv(h.thi)]);
+  else if(h.bo) o.push(['Điểm thi','Bỏ thi tháng']);
+  if(!h.chi_thi && h.tbkt!=null) o.push(['TB kiểm tra',sv(h.tbkt)]);
+  if(h.cc!=null) o.push(['Chuyên cần',h.comat+'/'+h.mauso+' ('+h.cc+'%)']);
+  if(h.xh!=null) o.push(['Điểm xếp hạng',sv(h.xh)]);
+  document.getElementById('dds').innerHTML=o.map(function(x){
+    return '<div><div class="l">'+esc(x[0])+'</div><div class="v">'+esc(x[1])+'</div></div>';
+  }).join('');
+  document.getElementById('ddb').innerHTML=
+    veTienBo(h)+veBaiTap(h)+veKT(h)+veLich(h)+veViTri(h)
+    +'<div class="kh"><h3>💬 Nhận xét của thầy cô</h3>'
+    +'<div class="nxbox">'+esc(h.nx)+'</div></div>';
+  ov.classList.add('on');
+  document.body.style.overflow='hidden';
+  ov.scrollTop=0;
+  var noi=ov.querySelector('.noi'); if(noi) noi.scrollTop=0;
+}
+function dong(){ov.classList.remove('on');document.body.style.overflow='';}
+document.addEventListener('click',function(ev){
+  var t=ev.target.closest?ev.target.closest('.nx'):null;
+  if(t){mo(+t.getAttribute('data-i'));return;}
+  if(ev.target===ov||ev.target.id==='dx')dong();
+});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape')dong();});
+</script>
+</body></html>
